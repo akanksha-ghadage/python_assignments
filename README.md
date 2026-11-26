@@ -1,6 +1,6 @@
 # 📁 Repository Overview
 
-This repository contains assignments focused on Python and SQL concepts relevant to data analytics, completed using Jupyter Notebook and PostgreSQL.
+This repository contains assignments focused on Python concepts relevant to data analytics, completed using Jupyter Notebook.
 
 
 ## How to View
